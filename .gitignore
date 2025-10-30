@@ -1,26 +1,38 @@
-# Dependencies
-node_modules/
-package-lock.json
-
-# Build outputs
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
 dist/
 build/
 
-# Environment files
-.env
-.env.local
+# Virtual Environment
+venv/
+env/
+ENV/
 
-# IDE specific files
+# IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Logs
-*.log
-npm-debug.log*
-
-# OS specific files
+# OS
 .DS_Store
 Thumbs.db
 
-# TypeScript cache
-*.tsbuildinfo
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+temp/
+
+# Downloads folder
+downloads/
+
+# Environment variables
+.env
